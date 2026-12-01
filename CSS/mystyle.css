@@ -749,3 +749,47 @@ footer p {
     gap: 4px;
   }
 }
+
+
+/* Обновления версии сайта только о сантехнике */
+.service-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+.service-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: #fef3c7;
+  font-size: 28px;
+}
+.service-note,
+.price-note {
+  max-width: 860px;
+  margin: 22px auto 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+.form-hint {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+.wa-btn {
+  background: #16a34a;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.2);
+}
+.wa-btn:hover { background: #15803d; }
+.service h3 { margin-top: 0; }
+@media (max-width: 960px) {
+  .service-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .service-grid { grid-template-columns: 1fr; }
+}
